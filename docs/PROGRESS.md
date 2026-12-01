@@ -1,5 +1,15 @@
 # 项目进度
 
+## 2026-12-01 — 公开仓库与 MIT 许可证
+
+- 添加标准 MIT License，版权人为 `ModHoarderHamster`。
+- README 增加许可证说明，CHANGELOG 移除“尚未选择许可证”。
+- GitHub 已识别 LICENSE 为 MIT。
+- 仓库已从 Private 切换为 Public。
+- 公开地址：`https://github.com/1363118666-cyber/HeartsTakeTime`
+- SSH 推送改用 `ssh.github.com:443`，解决本机 22 端口超时。
+- 已通过未登录网页请求确认公开仓库可访问。
+
 ## 2026-12-01 — GitHub 首次上传
 
 - 安装 GitHub CLI 2.106.0，并通过浏览器设备授权登录 `1363118666-cyber`。

@@ -176,3 +176,8 @@
 **决定**：仓库中的 `Directory.Build.props` 只负责导入可选的 `Directory.Build.user.props`；本机实际 `GamePath` 放在这个被 `.gitignore` 排除的文件里。
 
 **理由**：公开仓库不应包含作者电脑上的绝对路径。其他机器继续使用 SMAPI ModBuildConfig 的自动探测；本机探测失败时再通过 user props 覆盖。
+## D029：GitHub 仓库公开并使用 MIT License
+
+**决定**：源码仓库使用 MIT License 公开托管；版权署名使用模组作者名 `ModHoarderHamster`。
+
+**理由**：MIT 允许其他模组作者学习、修改和分发代码，同时保留版权与免责声明。Nexus 发布仍单独决定，不因 GitHub 公开而自动发布。
