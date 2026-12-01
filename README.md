@@ -89,7 +89,6 @@
 - 某些模组把 +250 当作“一颗心”奖励时，这个奖励也会被倍率缩放。
 - 与其他 Harmony 修改 `changeFriendship` 的模组仍需实机验证。
 - 多国语言文本尚未经过母语玩家校对。
-- 尚未选择发布许可证。
 
 ## 构建与测试
 
@@ -113,3 +112,7 @@ dotnet test .\HeartsTakeTime.sln -c Release --no-build
 - `docs/PROGRESS.md`：项目进度
 - `docs/DECISIONS.md`：重要决策
 - `docs/MODULES.md`：模块索引
+
+## 许可证
+
+本项目使用 MIT License，详见 [LICENSE](LICENSE)。
