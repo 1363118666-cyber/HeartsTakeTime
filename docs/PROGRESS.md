@@ -1,5 +1,16 @@
 # 项目进度
 
+## 2026-12-01 — GitHub 首次上传
+
+- 安装 GitHub CLI 2.106.0，并通过浏览器设备授权登录 `1363118666-cyber`。
+- 初始化本地 Git 仓库，默认分支为 `main`。
+- 本机游戏路径改放进被 Git 忽略的 `Directory.Build.user.props`，公开源码不再包含本机绝对路径。
+- 提交邮箱使用 GitHub noreply 地址，避免公开 QQ 邮箱。
+- 首次提交：`1337fc2 Initial commit: Hearts Take Time 0.1.0`。
+- 已上传 59 个源码和文档文件到私有仓库 `https://github.com/1363118666-cyber/HeartsTakeTime`。
+- 已确认远端不包含 `config.json`、`bin/`、`obj/` 或本机构建属性文件。
+- 仓库目前为 Private，尚未选择开源许可证。
+
 ## 2026-12-01 — 修复 0.5 取整边界
 
 - 复现海莉测试中的 `45 × 0.9 = 40` 偏差，确认根因是 `float` 倍率先转成 `double` 后产生 `40.499999...`。
