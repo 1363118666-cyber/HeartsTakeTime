@@ -1,0 +1,18 @@
+{
+  "Name": "Hearts Take Time",
+  "Author": "ModHoarderHamster",
+  "Version": "0.1.0",
+  "Description": "更真实的好感度：后期关系增长会逐渐变慢。",
+  "UniqueID": "ModHoarderHamster.HeartsTakeTime",
+  "EntryDll": "HeartsTakeTime.dll",
+  "MinimumApiVersion": "4.0.0",
+  "MinimumGameVersion": "1.6.0",
+  "UpdateKeys": [],
+  "Dependencies": [
+    {
+      "UniqueID": "spacechase0.GenericModConfigMenu",
+      "MinimumVersion": "1.16.0",
+      "IsRequired": false
+    }
+  ]
+}

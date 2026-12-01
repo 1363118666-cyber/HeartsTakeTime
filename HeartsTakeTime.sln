@@ -1,0 +1,36 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{7EE6F35B-EC67-4DA5-8E78-9DB2E24C8F47}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeartsTakeTime", "src\HeartsTakeTime\HeartsTakeTime.csproj", "{286E48F7-1AAB-4FC5-B766-065AD5C40294}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{0A4611A1-BD99-4703-838A-CC1B3B4C345C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HeartsTakeTime.Tests", "tests\HeartsTakeTime.Tests\HeartsTakeTime.Tests.csproj", "{1BEF3001-A160-4B6C-A027-FBD8DC12D567}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{286E48F7-1AAB-4FC5-B766-065AD5C40294}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{286E48F7-1AAB-4FC5-B766-065AD5C40294}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{286E48F7-1AAB-4FC5-B766-065AD5C40294}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{286E48F7-1AAB-4FC5-B766-065AD5C40294}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1BEF3001-A160-4B6C-A027-FBD8DC12D567}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1BEF3001-A160-4B6C-A027-FBD8DC12D567}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1BEF3001-A160-4B6C-A027-FBD8DC12D567}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1BEF3001-A160-4B6C-A027-FBD8DC12D567}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{286E48F7-1AAB-4FC5-B766-065AD5C40294} = {7EE6F35B-EC67-4DA5-8E78-9DB2E24C8F47}
+		{1BEF3001-A160-4B6C-A027-FBD8DC12D567} = {0A4611A1-BD99-4703-838A-CC1B3B4C345C}
+	EndGlobalSection
+EndGlobal

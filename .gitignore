@@ -1,0 +1,8 @@
+bin/
+obj/
+.vs/
+*.user
+config.json
+data/
+memory/
+Directory.Build.user.props
